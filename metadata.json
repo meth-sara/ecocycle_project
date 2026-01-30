@@ -1,0 +1,8 @@
+
+{
+  "name": "EcoCycle - Global Plastic Credit Marketplace",
+  "description": "A futuristic CleanTech platform for plastic credit trading, featuring AI-powered waste classification, 3D impact visualization, and blockchain-based ledger tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
